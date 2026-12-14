@@ -17,7 +17,7 @@
 <main><div class="wrap">
 <h1>Zigsum Destek</h1>
 <p class="lead">Soru, öneri ya da hata bildirimi için bize yazın: <a href="mailto:destek@temurtas.net">destek@temurtas.net</a></p>
-<p>Bir hata bildiriyorsanız, telefonunuzun modelini, işletim sistemi sürümünü ve mümkünse bir ekran görüntüsünü eklemeniz
+<p>Bir hata bildiriyorsanız, cihazınızın modelini, işletim sistemi sürümünü ve mümkünse bir ekran görüntüsünü eklemeniz
 sorunu bulmamızı kolaylaştırır. Genellikle birkaç gün içinde cevap veriyoruz.</p>
 
 <h2>Sık sorulan sorular</h2>
@@ -25,29 +25,58 @@ sorunu bulmamızı kolaylaştırır. Genellikle birkaç gün içinde cevap veriy
 <h3>Sayı Yolu nasıl oynanır?</h3>
 <p>Başlangıç hücresinden parmağınızı kaydırarak bir yol çizin. Girdiğiniz her hücredeki işlem (+, −, ×, ÷) sayınıza uygulanır.
 Hedef hücreye tam hedef sayıyla ulaştığınızda bölüm biter. Koyu hücreler duvardır; ÷ hücresine yalnızca sayınız tam
-bölünüyorsa girebilirsiniz. "Hepsini dolaş" bölümlerinde hedefe girmeden önce bütün hücrelerden geçmeniz gerekir.</p>
+bölünüyorsa girebilirsiniz. "Hepsini dolaş" bölümlerinde hedefe girmeden önce bütün hücrelerden, kontrol noktalı bölümlerde
+ise ★ işaretli hücrelerden geçmeniz gerekir.</p>
 
 <h3>Neden bazı bölümler kilitli?</h3>
 <p>Çözdüğünüz en ileri bölümden sonraki üç bölüm açık olur. Takıldığınız bir bölümü atlayıp ilerleyebilir,
 sonra geri dönebilirsiniz.</p>
 
-<h3>Günlük Kasa nasıl oynanır?</h3>
+<h3>Şifre Kasası nasıl oynanır?</h3>
 <p>Kasanın şifresi, rakamları birbirinden farklı dört haneli bir sayıdır. Her ipucu bir kodu ve o koddaki kaç rakamın
 doğru yerde, kaçının yanlış yerde olduğunu gösterir. Şifreyi bulmak için beş deneme hakkınız var.</p>
 
-<h3>Yeni kasa ne zaman açılır?</h3>
+<h3>İşlem Kasası nasıl oynanır?</h3>
+<p>Şifre, A B C D çarklarındaki birbirinden farklı dört rakamdır. İpuçları işlemlerdir; örneğin "A + D = 9" ya da
+"B = 2 × C". Çarkları çevirip bütün ipuçlarına uyan şifreyi girin; üç deneme hakkınız var. Yanlış bir denemede hangi
+ipuçlarının tutmadığı kırmızıyla gösterilir.</p>
+
+<h3>Yeni kasalar ne zaman açılır?</h3>
 <p>Her gün gece yarısı, cihazınızın saatine göre. Zorluk haftanın gününe bağlıdır: Pazartesi–Salı kolay,
-Çarşamba–Cuma orta, Cumartesi–Pazar zor. Aynı gün herkes aynı kasayı çözer.</p>
+Çarşamba–Cuma orta, Cumartesi–Pazar zor. Aynı gün herkes aynı kasaları çözer.</p>
+
+<h3>Günün Koşusu nedir, puan nasıl hesaplanır?</h3>
+<p>Her gün herkese aynı 8 bulmaca gelir. Çözdüğünüz her bulmaca 50 puandır. Koşuyu 5 dakikanın altında bitirirseniz
+kalan her saniye için bonus puan alırsınız (bonus, çözdüğünüz bulmaca oranında verilir). İpucu yoktur; takıldığınız bulmacayı
+pas geçebilirsiniz. Koşu başladıktan sonra süre, uygulamadan çıksanız da işlemeye devam eder.</p>
+
+<h3>Koşu ve haftalık tablo ne zaman yenilenir?</h3>
+<p>Yeni koşu her gün Türkiye saatiyle 10:00'da (UTC 07:00) başlar; haftalık tablo Pazar 10:00'da sıfırlanır. Bu saatler
+Google Play Games'in tablolarıyla aynıdır, böylece herkes aynı hafta içinde yarışır. Günlük puanlarınız haftalık toplamınıza
+eklenir; kaçırdığınız bir günün koşusu sonradan oynanamaz.</p>
+
+<h3>Haftalık tabloya nasıl katılırım?</h3>
+<p>iPhone ve iPad'de Game Center, Android'de Google Play Games hesabınızla. Cihazınızda oturum açıksa uygulama kendiliğinden
+bağlanır; değilse Günün Koşusu ekranındaki "giriş yap" düğmesini kullanın. iOS ve Android tabloları ayrıdır. Bağlanmadan da
+oynayabilir, puanınızı ve madalyalarınızı görebilirsiniz.</p>
+
+<h3>Madalyalar nedir?</h3>
+<p>Haftalık puanınıza göre verilir: 1.000 puanda Bronz, 2.000'de Gümüş, 3.000'de Altın, 3.800'de Elmas.</p>
 
 <h3>Serim neden sıfırlandı?</h3>
-<p>Seri, art arda açtığınız günleri sayar. Bir günü atlarsanız seri yeniden başlar.</p>
+<p>Seri, bir kasayı art arda açtığınız günleri sayar; her kasanın serisi ayrıdır. Bir günü atlarsanız seri yeniden başlar.</p>
 
 <h3>Telefonumu değiştirdim ya da uygulamayı sildim, ilerlemem nerede?</h3>
-<p>İlerlemeniz yalnızca cihazınızda saklanır; hesap ya da sunucu olmadığı için biz geri yükleyemeyiz.
-Yeni telefonu iCloud ya da Google yedeğinden kurduysanız, ilerlemeniz yedekle birlikte gelebilir.</p>
+<p>İlerlemeniz cihazınızda saklanır; Zigsum hesabı ya da sunucusu olmadığı için biz geri yükleyemeyiz.
+Yeni cihazı iCloud ya da Google yedeğinden kurduysanız, ilerlemeniz yedekle birlikte gelebilir. Game Center ya da Play Games'e
+bağlıysanız başarımlarınız ve tablodaki puanınız o hesapta da durur.</p>
 
 <h3>İnternet gerekiyor mu?</h3>
-<p>Hayır. Zigsum tamamen çevrimdışı çalışır.</p>
+<p>Bölümler, kasalar ve Günün Koşusu internetsiz oynanır. Haftalık tabloyu görmek ve başarımları Game Center ya da
+Play Games ile eşitlemek için internet gerekir.</p>
+
+<h3>iPad'de oynanır mı?</h3>
+<p>Evet. Zigsum iPad'de tam ekran, dikey ve yatay çalışır.</p>
 
 <h3>Reklam ya da uygulama içi satın alma var mı?</h3>
 <p>Şu anki sürümde yok.</p>
