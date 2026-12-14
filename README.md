@@ -25,6 +25,13 @@ Düz HTML + CSS; derleme adımı yok. GitHub Pages `main` dalının kökünden y
 
 Uygulamada veri işleyen yeni bir özellik (reklam, analitik, hata raporlama) eklenirse gizlilik sayfasını **o sürüm yayınlanmadan önce** güncelle ve yürürlük tarihini değiştir.
 
+## Tema
+
+Açık/koyu tema: Varsayılan olarak sistem ayarı geçerli; başlıktaki düğme tercihi `localStorage`'a (`theme`) yazar.
+Her sayfanın `<head>`'inde tercihi sayfa çizilmeden uygulayan küçük bir satır içi script ve `/assets/theme.js` var;
+başlıkta dil bağlantısının yanında `.theme` düğmesi. Yeni sayfa eklerken üçünü de kopyala. Renkler `assets/style.css`'in
+başındaki değişkenlerde (`:root`, `[data-theme="dark"]` ve `prefers-color-scheme` bloğu aynı değerleri taşır).
+
 ## Yerelde önizleme
 
 ```bash
