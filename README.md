@@ -18,7 +18,7 @@ Düz HTML + CSS; derleme adımı yok. GitHub Pages `main` dalının kökünden y
 
 ## Yeni uygulama eklemek
 
-1. `zigsum/` ve `en/zigsum/` klasörlerini kopyalayıp metinleri yeni uygulamaya göre değiştir.
+1. `safe-and-sum/` ve `en/safe-and-sum/` klasörlerini kopyalayıp metinleri yeni uygulamaya göre değiştir.
 2. Gizlilik politikası uygulamanın **gerçekte** yaptığıyla birebir uyuşmalı (reklam, analitik, hesap, ağ bağlantısı).
 3. Ana sayfalara (`index.html`, `en/index.html`) bir kart ekle.
 4. Simgeyi `assets/<uygulama>-icon.png` (256×256) olarak koy.
