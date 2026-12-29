@@ -36,6 +36,10 @@ Görünüm `assets/safe-and-sum/oyna.css`'te. Denemeler ziyaretçinin tarayıcı
 Ekran görüntüleri `sayi-yolu/store-assets/play/phone-*.png`'den: `cwebp -q 80 -resize 540 0 <png> -o assets/safe-and-sum/ekran-<dil>-<n>.webp`.
 Açılmış kasayı gösteren görsel (6.) konmadı: çekildiği günün şifresini gösteriyor.
 
+## Mildly Alarmed görselleri
+
+`assets/mildly-alarmed/ekran-<dil>-<n>.webp`, `kalk/store-assets/raw/raw-<dil>-<n>.png` dosyalarından: `cwebp -q 80 -resize 540 0 <png> -o <webp>`. Ham görseller `kalk/scripts/sahne-cek.sh` ile yeniden çizilir.
+
 ## Tema
 
 Açık/koyu tema: Varsayılan olarak sistem ayarı geçerli; başlıktaki düğme tercihi `localStorage`'a (`theme`) yazar.
